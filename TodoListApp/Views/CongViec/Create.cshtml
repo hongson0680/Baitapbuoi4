@@ -1,0 +1,35 @@
+﻿@model TodoListApp.Models.CongViec
+
+@{
+    ViewData["Title"] = "Thêm mới công việc";
+}
+
+<h3>Thêm mới công việc</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div class="form-group">
+                <label class="control-label">Mã công việc</label>
+                <input asp-for="MaCongViec" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label class="control-label">Tên công việc</label>
+                <input asp-for="TenCongViec" class="form-control" />
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="TrangThaiHoanThanh" /> Trạng thái hoàn thành
+                </label>
+            </div>
+            <br />
+            <div class="form-group">
+                <input type="submit" value="Tạo mới" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Quay trở lại</a>
+</div>
